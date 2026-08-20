@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "mi-proyecto",
+    "slug": "mi-proyecto",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
